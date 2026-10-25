@@ -79,7 +79,8 @@ public class AudioCodec {
      */
     public static final AudioCodec AMR = new AudioCodec(97, "AMR/8000", null);
 
-    private static final AudioCodec[] sCodecs = {GSM_EFR, AMR, GSM, PCMU, PCMA};
+    // EWA OS: AMR and GSM-EFR (AMR code) are not built into librtp_jni (patents)
+    private static final AudioCodec[] sCodecs = {GSM, PCMU, PCMA};
 
     private AudioCodec(int type, String rtpmap, String fmtp) {
         this.type = type;

@@ -22,7 +22,6 @@ cc_library_shared {
         "util.cpp",
         "rtp_jni.cpp",
 
-        "AmrCodec.cpp",
         "G711Codec.cpp",
         "GsmCodec.cpp",
     ],
@@ -37,17 +36,10 @@ cc_library_shared {
         "libcutils",
         "liblog",
         "libnativehelper",
-        "libstagefright_amrnb_common",
         "libutils",
     ],
     static_libs: [
         "libgsm",
-        "libstagefright_amrnbdec",
-        "libstagefright_amrnbenc",
-    ],
-    include_dirs: [
-        "frameworks/av/media/libstagefright/codecs/amrnb/enc/src",
-        "frameworks/av/media/libstagefright/codecs/amrnb/dec/src",
     ],
     cflags: [
         "-fvisibility=hidden",
