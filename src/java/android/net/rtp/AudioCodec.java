@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+// Modified by EWA ERP, 2026-10: rtp: no AMR and GSM-EFR codecs.
+
 package android.net.rtp;
 
 import java.util.Arrays;

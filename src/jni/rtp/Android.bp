@@ -12,6 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+// Modified by EWA ERP, 2026-10: rtp: no AMR and GSM-EFR codecs.
+
 cc_library_shared {
     name: "librtp_jni",
     srcs: [
